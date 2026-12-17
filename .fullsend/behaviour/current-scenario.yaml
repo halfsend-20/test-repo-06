@@ -1,0 +1,21 @@
+ops:
+    - description: Emit review JSON
+      op: write_fixture
+      args: output/agent-result.json, fixtures/review/reject.json
+      content: |
+        {
+          "action": "reject",
+          "pr_number": 1,
+          "repo": "owner/repo",
+          "head_sha": "b6eadbb2c758ab54a01ecd4ffd48732d64210605",
+          "body": "Behaviour smoke: the review bot rejects this approach.",
+          "findings": [
+            {
+              "severity": "critical",
+              "category": "design-direction",
+              "file": "behaviour/pr.txt",
+              "line": 1,
+              "description": "Behaviour smoke finding so the review rejects the approach."
+            }
+          ]
+        }
