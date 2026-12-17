@@ -1,0 +1,24 @@
+version: "1"
+runtime: dummy
+roles:
+  - fullsend
+  - triage
+  - coder
+  - review
+  - retro
+  - prioritize
+agents:
+  - name: code
+    source: https://raw.githubusercontent.com/fullsend-ai/agents/e45c59760b36a91e89e53e9e80ed995254a15019/harness/code.yaml#sha256=5423324dc3a0588bce47d4c9c5a7ce33c0102c4abcb4d901acc4538649bf2fff
+  - name: fix
+    source: https://raw.githubusercontent.com/fullsend-ai/agents/e45c59760b36a91e89e53e9e80ed995254a15019/harness/fix.yaml#sha256=db09b72c3f96413753890b764ebbe89fec9fd3e89d4361d954bde7252dc60a8c
+  - name: prioritize
+    source: https://raw.githubusercontent.com/fullsend-ai/agents/e45c59760b36a91e89e53e9e80ed995254a15019/harness/prioritize.yaml#sha256=8b0909221adf833655058e11aa3b203f40c484b4056ea4d8fff09bf24095ddd4
+  - name: retro
+    source: https://raw.githubusercontent.com/fullsend-ai/agents/e45c59760b36a91e89e53e9e80ed995254a15019/harness/retro.yaml#sha256=f702b299cf2993e5e6e9205ef8aff00e4353fdb8e048f95b0ba26570985c7f15
+  - name: review
+    source: https://raw.githubusercontent.com/fullsend-ai/agents/e45c59760b36a91e89e53e9e80ed995254a15019/harness/review.yaml#sha256=2504027fd2f61d68d3c208027f96b28a96456a2e24a295724a6840ad0b587653
+  - name: triage
+    source: https://raw.githubusercontent.com/fullsend-ai/agents/e45c59760b36a91e89e53e9e80ed995254a15019/harness/triage.yaml#sha256=320a96ea807d255fbb91c03430a50fd6f35eb7451c3226b6a3455989a6d42b0e
+allowed_remote_resources:
+  - https://raw.githubusercontent.com/fullsend-ai/agents/
